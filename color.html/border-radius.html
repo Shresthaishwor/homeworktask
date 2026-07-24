@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Border Radius</title>
+    <style>
+        .w-200{
+            width: 200px;
+            height: 200px;
+        }
+        .box{
+         
+            background-color: blue;
+            border: 5px solid green;
+            border-radius: 25px;
+        }
+        .box1{
+            
+            background-color: red;
+            border: 5px solid blue;
+        border-radius: 0px 50px; 
+           }
+
+           .box3{
+           
+            background-color: black;
+            border: 5px solid yellow;
+            border-radius: 50px 0px;
+           }
+           
+           .box2{
+           
+            background-color: lightgreen;
+            border-radius: 50%;
+           }
+    </style>
+</head>
+<body>
+    <div class="box w-200"></div>
+    <div class="box1 w-200" ></div>
+    <div class="box2 w-200"></div>
+    <div class="box3 w-200"></div>
+</body>
+</html>
